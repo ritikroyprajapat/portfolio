@@ -1,6 +1,6 @@
 import React from "react";
 
-import pic from "../../public/photo.avif";
+import pic from "../../public/photo.jpg";
 
 import { FaSquareFacebook } from "react-icons/fa6";
 import { FaLinkedin } from "react-icons/fa";
@@ -37,11 +37,12 @@ function Home() {
             </div>
             <br />
             <p className="text-sm md:text-md text-justify">
-              Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-              Quisquam, recusandae consequatur. Accusamus sint libero eligendi
-              laborum fuga repudiandae? Asperiores tempore eos animi dolores
-              corrupti! Sint quos, mollitia architecto aliquam nesciunt, optio
-              cum delectus sit voluptatum aut ratione quaerat veniam aperiam!
+            
+              "I am a web Developer with a strong foundation in front-end technologies
+               like,HTML,CSS,JavaScript and React,along with knowledge of back-end tools
+               like node.js and MongoDB, I Love solving problems and building creative 
+               digital solutions. I have also a knowledge of c and c++ and I love to solve 
+               problems of DSA"
             </p>
             <br />
             {/* social media icons */}
@@ -50,12 +51,12 @@ function Home() {
                 <h1 className="font-bold text-center ">Available on</h1>
                 <ul className="flex space-x-5">
                   <li>
-                    <a href="https://www.facebook.com/" target="_blank">
+                    <a href="https://www.facebook.com/share/1DS4KLTXs6/" target="_blank">
                       <FaSquareFacebook className="text-2xl cursor-pointer" />
                     </a>
                   </li>
                   <li>
-                    <a href="https://www.linkedin.com/" target="_blank">
+                    <a href="https://www.linkedin.com/in/ritik-prajapat-94b8ba319/" target="_blank">
                       <FaLinkedin className="text-2xl cursor-pointer" />
                     </a>
                   </li>
@@ -72,7 +73,7 @@ function Home() {
                 </ul>
               </div>
               <div className=" space-y-2">
-                <h1 className="font-bold text-center">Currently working on</h1>
+                <h1 className="font-bold text-center">I have knowledge of</h1>
                 <div className="flex space-x-5">
                   <SiMongodb className="text-2xl md:text-3xl hover:scale-110 duration-200 rounded-full border-[2px] cursor-pointer" />
                   <SiExpress className="text-2xl md:text-3xl hover:scale-110 duration-200 rounded-full border-[2px] cursor-pointer" />
